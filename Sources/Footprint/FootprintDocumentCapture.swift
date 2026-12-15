@@ -112,6 +112,8 @@ extension Footprint {
         try await SwiftOnboardingComponentsShared._Footprint.shared.getDocumentConfig()
     }
 
+    public static let biometricConsentText = SwiftOnboardingComponentsShared._Footprint.shared.BIOMETRIC_CONSENT_TEXT
+
     public func submitConsent(consentLanguageText: String, mlConsent: Bool = false) async throws {
         try await SwiftOnboardingComponentsShared._Footprint.shared.submitConsent(
             consentLanguageText: consentLanguageText,
